@@ -15,8 +15,12 @@ def validate_entry(text: str, max_chars: int = MAX_CHARS) -> str:
     """Validate that the entry is a non-empty single UTF-8 line within max_chars."""
     if not text or not text.strip():
         raise ValueError("Entry must not be empty or whitespace-only.")
-    if "\n" in text or "\r" in text:
-        raise ValueError("Entry must be a single line with no newline characters.")
+    if "\n" in text or "\r" in text or len(text.splitlines()) != 1:
+        raise ValueError(
+            "Entry must be a single line with no newline or carriage return characters."
+        )
+    if text != text.strip():
+        raise ValueError("Entry must not have leading or trailing whitespace.")
     if len(text) > max_chars:
         raise ValueError(
             f"Entry is {len(text)} characters, exceeding the limit of {max_chars}."
