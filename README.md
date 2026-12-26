@@ -6,7 +6,7 @@
 
 Submission for the [One-Line Cheeseburger Recipe](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27) bounty on make.fun: a stdlib-only Python program that writes a single 160-character McDonald's-style cheeseburger recipe.
 
-> Dry-toast plain bun; sear 1.6oz beef patty 45s/side, salt, pepper; melt American cheese; 1 tbsp ketchup, 1/2 tsp mustard, diced onion, 2 dill pickles; wrap 60s.
+> Sizzle thin salt-pepper beef, melt glossy American cheese; add ketchup, a dab of mustard, rehydrated minced onion, tangy dill pickles; steam-wrap a plain bun.
 
 ## Run
 
